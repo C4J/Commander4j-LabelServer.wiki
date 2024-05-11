@@ -6,4 +6,6 @@ AutoLab4j is designed to send data when requested via a Modbus signal and is int
 
 The LabelServer application will send data to a labeller when an operator has assigned an order to a production line within the Commander4j application. This is more suitable for [Case/Tray Label Printing](https://github.com/C4J/Commander4j/wiki/Case-Label) where the data remains the same (no SSCC).
 
+You should refer to the documentation on [Production Lines & Labellers](https://github.com/C4J/Commander4j/wiki/Production-Lines-%26-Labellers
+)
 
