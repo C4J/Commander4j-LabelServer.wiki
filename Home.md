@@ -4,6 +4,6 @@ It shares a lot with the [AutoLab4j](https://github.com/C4J/Commander4j-AutoLab/
 
 AutoLab4j is designed to send data when requested via a Modbus signal and is intended to generate a unique SSCC on each request. This makes the AutoLab4j program more suitable for [Pallet Label Printing](https://github.com/C4J/Commander4j/wiki/Pallet-Label).
 
-The LabelServer application will send data to a labeller when an operator has assigned an order to a production line within the Commander4j application. This is more suitable for Case/Tray label printing where the data remains the same (no SSCC).
+The LabelServer application will send data to a labeller when an operator has assigned an order to a production line within the Commander4j application. This is more suitable for [Case/Tray Label Printing](https://github.com/C4J/Commander4j/wiki/Case-Label) where the data remains the same (no SSCC).
 
 
