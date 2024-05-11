@@ -1,6 +1,6 @@
 LabelServer is a module of Commander4j which is designed to send data provided by Commander4j to external Labellers via a script which is just plain text. The script can contain specific printer commands and or data in whatever combination is needed. Therefore the application can accomodate a variety of printer types. 
 
-It shares a lot with the AutoLab4j module but has some important differences as well.
+It shares a lot with the [AutoLab4j](https://github.com/C4J/Commander4j-AutoLab/wiki) module but has some important differences as well.
 
 AutoLab4j is designed to send data when requested via a Modbus signal and is intended to generate a unique SSCC on each request. This makes the AutoLab4j program more suitable for Pallet Label printing.
 
