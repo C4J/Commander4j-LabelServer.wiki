@@ -1,3 +1,5 @@
+Wiki has now moved to [[https://wiki.commander4j.com/index.php?title=LabelServer4j here]]
+
 LabelServer is a module of [Commander4j](https://github.com/C4J/Commander4j/wiki) which is designed to send data provided by Commander4j to external Labellers via a script which is just plain text. The script can contain specific printer commands and or data in whatever combination is needed. Therefore the application can accomodate a variety of printer types. 
 
 It shares a lot with the [AutoLab4j](https://github.com/C4J/Commander4j-AutoLab/wiki) module but has some important differences as well.
